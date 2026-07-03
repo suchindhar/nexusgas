@@ -3,6 +3,9 @@
 ### AI-Powered Natural Gas Market Intelligence & Forecasting Platform
 
 > **Forecast • Analyze • Simulate • Understand Energy Markets with AI**
+<img width="1882" height="832" alt="image" src="https://github.com/user-attachments/assets/f9e1f7ba-e5e8-4124-baac-8c9e9ed03313" />
+<img width="1677" height="816" alt="image" src="https://github.com/user-attachments/assets/09c114e1-c9f9-46a3-b629-bf2ca6e6d44c" />
+<img width="1901" height="312" alt="image" src="https://github.com/user-attachments/assets/c27ea436-057b-4f77-88c2-aeec038c7ae5" />
 
 ------------------------------------------------------------------------
 
@@ -122,8 +125,8 @@ streamlit run app.py
 -   [x] Ensemble forecasting
 -   [x] Monte Carlo simulation
 -   [x] News sentiment
--   [ ] Portfolio optimization
--   [ ] AI reports
+-   [x] Portfolio optimization
+-   [x] AI reports
 
 ## 👨‍💻 Author
 
