@@ -1,0 +1,18 @@
+streamlit>=1.38
+pandas
+numpy
+plotly
+prophet
+xgboost
+scikit-learn
+fredapi
+yfinance
+python-dotenv
+requests
+vaderSentiment
+
+# Optional — only needed if you flip ENABLE_LSTM = True in core/models.py.
+# Left out of the default install because it routinely exceeds Streamlit
+# Community Cloud's free-tier memory limit. See the "Model" tab in-app
+# for the reasoning.
+# tensorflow
