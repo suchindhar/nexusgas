@@ -1,4 +1,4 @@
-<img width="1901" height="802" alt="image" src="https://github.com/user-attachments/assets/44b21e4f-d0be-4576-9a46-1cc0d45aff88" /># 🔷 NexusGas AI
+# 🔷 NexusGas AI
 
 ### AI-Powered Natural Gas Market Intelligence & Forecasting Platform
 
