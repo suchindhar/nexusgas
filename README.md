@@ -1,4 +1,4 @@
-# 🔷 NexusGas AI
+<img width="1901" height="802" alt="image" src="https://github.com/user-attachments/assets/44b21e4f-d0be-4576-9a46-1cc0d45aff88" /># 🔷 NexusGas AI
 
 ### AI-Powered Natural Gas Market Intelligence & Forecasting Platform
 
@@ -31,6 +31,10 @@ walk-forward validation, and explainable analytics.
 -   Live NG=F futures integration
 -   Technical indicators
 -   Interactive Plotly dashboards
+<img width="1917" height="840" alt="image" src="https://github.com/user-attachments/assets/023bef78-1799-41ef-85fd-0354d0b85ed7" />
+<img width="1901" height="802" alt="image" src="https://github.com/user-attachments/assets/c20536ff-ad1c-4b44-bba8-16fb1a42cab1" />
+<img width="1812" height="482" alt="image" src="https://github.com/user-attachments/assets/29de3fb5-3816-4508-9bcf-52f20feb90d6" />
+
 
 ### 🤖 AI Forecasting
 
@@ -45,18 +49,26 @@ walk-forward validation, and explainable analytics.
 -   Monte Carlo simulation
 -   Volatility estimation
 -   Scenario analysis
+<img width="1882" height="821" alt="image" src="https://github.com/user-attachments/assets/7203fbb8-f10a-450f-9c15-2dc25cd1dfe5" />
+<img width="1905" height="787" alt="image" src="https://github.com/user-attachments/assets/4b23584c-e41b-4f19-ba53-7624a2a68e72" />
 
 ### 💰 Contract Intelligence
 
 -   Buy/Sell profit calculator
 -   ROI estimation
 -   Storage cost analysis
+<img width="1905" height="847" alt="image" src="https://github.com/user-attachments/assets/4470acdb-1fc8-48db-8132-5a71a36deab2" />
+<img width="1887" height="630" alt="image" src="https://github.com/user-attachments/assets/8ebe9a44-8d03-4dc7-ab4b-b0021bed78c3" />
+
+
 
 ### 📰 Market News
 
 -   Google News RSS
 -   AI sentiment scoring
 -   Market event tracking
+<img width="1901" height="852" alt="image" src="https://github.com/user-attachments/assets/7529fa27-7f86-4147-b248-996ab58dd2e1" />
+<img width="1892" height="862" alt="image" src="https://github.com/user-attachments/assets/749a552d-72cb-486f-8880-4869d4b2fa27" />
 
 ------------------------------------------------------------------------
 
